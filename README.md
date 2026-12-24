@@ -16,7 +16,7 @@ I have 17+ years of experience across humanitarian organisations, telecommunicat
 | Project | What it does |
 |---|---|
 | [skill-gap-analyzer](https://github.com/fmarazi/skill-gap-analyzer) | Compares a CV with a set of job ads and ranks the skills to learn next |
-| [t4d-claude-skills](https://github.com/fmarazi/t4d-claude-skills) | Claude skills for T4D work: Kobo forms, concept notes, Power Apps, incident reports (in French) |
+| [t4d-claude-skills](https://github.com/fmarazi/t4d-claude-skills) | Claude skills for UN and NGO job applications, Kobo forms, concept notes, Power Apps and incident reports |
 | [chad-cities-map](https://github.com/fmarazi/chad-cities-map) | A small interactive map of cities in Chad, made with Python and Folium |
 
 ## Certifications and education
